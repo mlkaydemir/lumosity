@@ -1,6 +1,6 @@
 import { GraphNetwork } from '../core/GraphNetwork.ts';
 import { PacketManager } from '../core/PacketManager.ts';
-import { Packet, PacketColor, NetworkNode } from '../core/types.ts';
+import { PacketColor, NetworkNode } from '../core/types.ts';
 
 interface VisualParticle {
   x: number;

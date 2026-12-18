@@ -1,4 +1,4 @@
-import { GameStats, Packet, PacketType } from './types.ts';
+import { GameStats, Packet } from './types.ts';
 
 export class ScoreEngine {
   private stats: GameStats;
@@ -23,6 +23,7 @@ export class ScoreEngine {
       failedPackets: 0,
       malwareQuarantined: 0,
       malwareLeaked: 0,
+      dualSplitsProcessed: 0,
       accuracy: 100,
       avgReactionTimeMs: 0,
       reactionSamples: [],
@@ -105,7 +106,7 @@ export class ScoreEngine {
     return { pointsAdded, lifeAwarded };
   }
 
-  public handleFailure(packet: Packet, isMalwareLeaked: boolean = false): { livesRemaining: number; isGameOver: boolean } {
+  public handleFailure(_packet: Packet, isMalwareLeaked: boolean = false): { livesRemaining: number; isGameOver: boolean } {
     this.stats.totalPackets++;
     this.stats.failedPackets++;
     this.stats.combo = 0;

@@ -3,8 +3,6 @@ import {
   GameStats,
   GameEvent,
   GameEventListener,
-  NetworkNode,
-  TrackSegment,
   Packet
 } from './types.ts';
 import { GraphNetwork } from './GraphNetwork.ts';

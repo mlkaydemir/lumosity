@@ -1,7 +1,6 @@
 export class AudioManager {
   private ctx: AudioContext | null = null;
   private isMuted: boolean = false;
-  private initialized: boolean = false;
 
   constructor() {}
 
@@ -14,7 +13,6 @@ export class AudioManager {
         if (this.ctx.state === 'suspended') {
           this.ctx.resume();
         }
-        this.initialized = true;
         return true;
       }
     } catch {

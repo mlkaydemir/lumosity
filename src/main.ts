@@ -51,7 +51,7 @@ function bootstrap() {
     if (event.type === 'PACKET_SPAWN') {
       lastSpawnTime = Date.now();
     } else if (event.type === 'PACKET_SPLIT_FISSION') {
-      const { junctionNode, childPackets } = event.payload;
+      const { junctionNode } = event.payload;
       renderer.spawnSparks(junctionNode.x, junctionNode.y, '#00f0ff', 20);
       renderer.spawnSparks(junctionNode.x, junctionNode.y, '#ff007f', 20);
       renderer.addFloatingText(junctionNode.x, junctionNode.y - 6, 'DUAL SPLIT! ⚛️', '#ffffff');
